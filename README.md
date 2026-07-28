@@ -103,7 +103,21 @@ Compared category-wise performance to identify growth opportunities.
 Analyzed trends to support better business decisions.
 Built an interactive dashboard for quick and effective reporting.
 
+--- 
+
+📂 Repository Structure
+```
+Ecommerce-Sales-Dashboard/
+│
+├── Analysisppt.ppt
+├── Cleaning.ipynb
+├── CustomerBehavior.png
+├── CustomerBehavior_Dashboard.pbix
+├── README.md
+└── customer_shopping_behavior.csv
+```
 ---
+
 
 📊 Skills Demonstrated
 Data Cleaning
